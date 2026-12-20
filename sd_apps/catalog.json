@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "base_url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/",
+  "games_dir": "/system/games",
+  "apps_dir": "/system/apps",
+  "count": 11,
+  "items": [
+    {
+      "id": "block_builder",
+      "name": "Xây khối",
+      "category": "game",
+      "file": "BlockBuilder.lua",
+      "path": "games/BlockBuilder.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Sandbox đặt & phá khối tự do trên màn hình",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/BlockBuilder.lua"
+    },
+    {
+      "id": "carrom",
+      "name": "Carrom",
+      "category": "game",
+      "file": "Carrom.lua",
+      "path": "games/Carrom.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Bắn bi trên bàn 4 lỗ theo lượt",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/Carrom.lua"
+    },
+    {
+      "id": "dino_game",
+      "name": "Khủng long chạy",
+      "category": "game",
+      "file": "DinoGame.lua",
+      "path": "games/DinoGame.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Game khủng long vượt chướng ngại vật",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/DinoGame.lua"
+    },
+    {
+      "id": "flappy_bird",
+      "name": "Flappy Bird",
+      "category": "game",
+      "file": "FlappyBird.lua",
+      "path": "games/FlappyBird.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Điều khiển chim bay qua các ống",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/FlappyBird.lua"
+    },
+    {
+      "id": "ping_pong",
+      "name": "Ping Pong",
+      "category": "game",
+      "file": "PingPong.lua",
+      "path": "games/PingPong.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Đánh bóng bàn đối kháng với AI",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/PingPong.lua"
+    },
+    {
+      "id": "racing_game",
+      "name": "Đua xe tốc độ",
+      "category": "game",
+      "file": "RacingGame.lua",
+      "path": "games/RacingGame.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Lái xe né xe ngược chiều trên đường đua",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/RacingGame.lua"
+    },
+    {
+      "id": "ran",
+      "name": "Rắn săn mồi",
+      "category": "game",
+      "file": "ran.lua",
+      "path": "games/ran.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Game rắn săn mồi cổ điển",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/ran.lua"
+    },
+    {
+      "id": "solo_shooter",
+      "name": "Sinh tồn solo",
+      "category": "game",
+      "file": "SoloShooter.lua",
+      "path": "games/SoloShooter.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Bắn súng sinh tồn với vòng bo thu hẹp",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/SoloShooter.lua"
+    },
+    {
+      "id": "tetris_game",
+      "name": "Xếp gạch Tetris",
+      "category": "game",
+      "file": "TetrisGame.lua",
+      "path": "games/TetrisGame.lua",
+      "target_dir": "/system/games",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Xếp khối gạch cổ điển ghi điểm",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/games/TetrisGame.lua"
+    },
+    {
+      "id": "lich",
+      "name": "Lịch âm dương",
+      "category": "app",
+      "file": "lich.lua",
+      "path": "apps/lich.lua",
+      "target_dir": "/system/apps",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Xem lịch dương, lịch âm và tiết khí",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/apps/lich.lua"
+    },
+    {
+      "id": "pixel_art",
+      "name": "Vẽ tranh pixel",
+      "category": "app",
+      "file": "PixelArt.lua",
+      "path": "apps/PixelArt.lua",
+      "target_dir": "/system/apps",
+      "models": [
+        "fx880"
+      ],
+      "version": "1.0",
+      "description": "Vẽ pixel art và lưu file BMP ra thẻ nhớ",
+      "url": "https://raw.githubusercontent.com/HC-Dev123/HC-Calc/refs/heads/main/sd_apps/apps/PixelArt.lua"
+    }
+  ]
+}
